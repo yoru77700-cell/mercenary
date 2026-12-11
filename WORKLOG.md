@@ -152,4 +152,6 @@
 
 **Metrics:** `npm test` passed (21/21), `npm run sim` passed (same-seed baseline; 1,000-entity step 0.030 ms), `npx tsc --noEmit` passed, and `GITHUB_PAGES=true npm run build` passed with `/mercenary/` asset URLs and all five GLBs verified byte-identical in `dist`. Vite's >500 kB bundle warning remains. The GitHub repo is private; current integration token has repository push/admin permissions but cannot access the Pages API (403), so the user will enable Pages access before deployment.
 
-**Next:** Commit/push the private-source deployment workflow and build-path fixes. After the user enables Pages, manually run the workflow and verify the live project URL and loaded assets.
+**Status:** Committed and pushed the source, workflow and deployment instructions to the private `main` branch (`2b2cd60`, `Prepare Mercenary for GitHub Pages`). No Pages deployment was triggered. The GitHub Pages API is unavailable to the current integration token (403), so the owner must enable Pages from repository Settings.
+
+**Next:** After the owner enables GitHub Pages with GitHub Actions as the source and confirms the intended site access level, manually run the workflow and verify the live project URL and loaded assets.

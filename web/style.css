@@ -1,0 +1,32 @@
+* { box-sizing: border-box; }
+html, body, #app { margin: 0; width: 100%; height: 100%; overflow: hidden; background: #101721; font: 14px/1.4 Inter, ui-sans-serif, system-ui, sans-serif; }
+.sim-shell { position: relative; width: 100%; height: 100%; color: #e8f1f7; }
+.sim-shell canvas { display: block; width: 100%; height: 100%; }
+.sim-panel { position: absolute; z-index: 2; top: 16px; left: 16px; display: grid; gap: 9px; min-width: 250px; padding: 14px 16px; border: 1px solid #445362; border-radius: 12px; background: #111b25dd; box-shadow: 0 8px 28px #0006; backdrop-filter: blur(8px); }
+.sim-panel strong { font-size: 15px; letter-spacing: .02em; }
+.sim-stats { color: #b6c9d7; font-variant-numeric: tabular-nums; }
+.sim-controls { color: #8fa8b9; font-size: 11px; }
+.sim-save { justify-self: start; padding: 6px 9px; border: 1px solid #526778; border-radius: 6px; background: #20303c; color: #d9e8f0; cursor: pointer; font-size: 11px; }
+.sim-panel label { display: flex; align-items: center; gap: 8px; color: #d4e0e8; }
+.sim-panel input { accent-color: #57c4e4; }
+.sim-panel .sim-trace { font-size: 12px; }
+.sim-panel .sim-trace input { max-width: 170px; font-size: 11px; }
+.sim-label { position: absolute; z-index: 1; right: 18px; bottom: 20px; padding: 8px 11px; border: 1px solid #d5b45388; border-radius: 7px; background: #111b25cc; color: #ffd166; font: 600 11px/1.2 ui-monospace, monospace; letter-spacing: .08em; pointer-events: none; }
+.debug-panel { position:absolute;z-index:2;top:14px;right:14px;width:min(300px,calc(100% - 28px));max-height:calc(100% - 28px);overflow:auto;padding:14px;border:1px solid #587087;border-radius:10px;background:#111b25ee;box-shadow:0 8px 28px #0007;color:#e3eef5;font-size:12px; }
+.debug-panel[hidden] { display:none; }
+.debug-panel>strong { display:block;margin-bottom:10px; }
+.tuning-sliders { display:grid;gap:8px; }
+.tuning-row { display:grid;gap:3px;color:#b8c9d4; }
+.tuning-row span { display:flex;justify-content:space-between; }
+.tuning-row input { width:100%;accent-color:#57c4e4; }
+.copy-params { margin-top:10px;padding:6px 8px;border:1px solid #526778;border-radius:5px;background:#20303c;color:#e6f1f7;cursor:pointer; }
+.debug-metrics { margin:10px 0 0;color:#9db4c2;font:10px/1.5 ui-monospace,monospace;white-space:pre-wrap; }
+.loading-screen { position: fixed; z-index: 10; inset: 0; display: grid; place-items: center; background: #101721; color: #e8f1f7; }
+.loading-card { display: grid; gap: 14px; width: min(440px, calc(100% - 32px)); padding: 24px; border: 1px solid #445362; border-radius: 14px; background: #17232e; box-shadow: 0 16px 48px #0008; }
+.loading-card strong { font-size: 18px; }
+.loading-card progress { width: 100%; height: 12px; accent-color: #57c4e4; }
+.loading-status { color: #b6c9d7; overflow-wrap: anywhere; font-size: 12px; }
+.loading-error .loading-card { border-color: #a64b54; }
+.loading-error p { margin: 0; color: #ffd2d5; overflow-wrap: anywhere; }
+.loading-error button { justify-self: start; padding: 8px 14px; border: 0; border-radius: 6px; background: #57c4e4; color: #10202a; cursor: pointer; }
+@media (max-width: 600px) { .sim-panel { top: 8px; left: 8px; gap: 6px; min-width: 0; max-width: calc(100% - 16px); padding: 10px 12px; } .sim-panel strong { font-size: 13px; } .sim-label { right: 8px; bottom: 8px; } }

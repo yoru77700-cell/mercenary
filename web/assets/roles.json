@@ -1,0 +1,9 @@
+{
+  "player": {"model":"/models/rank-1-core-sci-fi-led-posable-rigged.glb","scale":1,"forward":"+Z","animationFallback":"procedural"},
+  "soldier": {"model":"/models/rank-2-core-sci-fi-led-posable-rigged.glb","variants":["/models/rank-3-core-sci-fi-led-posable-rigged.glb","/models/rank-4-core-sci-fi-led-posable-rigged.glb"],"scale":1,"forward":"+Z","animationFallback":"procedural"},
+  "boss": {"model":"/models/rank-5-core-sci-fi-led-posable-rigged.glb","scale":1.6,"forward":"+Z","animationFallback":"procedural","needsUserConfirmation":true},
+  "zombie": {"primitive":"capsule","color":"#a1b475","scale":[0.8,1,0.8]},
+  "environment": {"primitive":"box-rooftop","color":"#35495a"},
+  "prop": {"primitive":"box","color":"#64717d"},
+  "weapon": {"primitive":"box","color":"#596e7e"}
+}

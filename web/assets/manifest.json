@@ -1,0 +1,12 @@
+{
+  "generatedFrom": "models/*.glb",
+  "unitAssumption": "1 GLB unit = 1 meter (each character's local Y bounds are approximately 0..1); confirm against intended in-game scale.",
+  "assets": [
+    {"path":"models/rank-1-core-sci-fi-led-posable-rigged.glb","format":"glb","vertices":7832,"triangles":4797,"skinned":true,"animationClips":[],"boundingBox":{"min":[-0.122309,0.000000,-0.474560],"max":[0.122309,1.000000,0.474560]},"dimensions":[0.244618,1.000000,0.949119],"embeddedImages":["normal (PNG)","color (JPEG)","ORM (JPEG)","LED emissive atlas (PNG)"],"scale":1,"feetAtY":0,"orientation":"Assumed +Z forward; verify visually."},
+    {"path":"models/rank-2-core-sci-fi-led-posable-rigged.glb","format":"glb","vertices":8328,"triangles":4857,"skinned":true,"animationClips":[],"boundingBox":{"min":[-0.120352,0.000000,-0.470646],"max":[0.120352,1.000000,0.470646]},"dimensions":[0.240705,1.000000,0.941292],"embeddedImages":["normal (PNG)","color (JPEG)","ORM (JPEG)","LED emissive atlas (PNG)"],"scale":1,"feetAtY":0,"orientation":"Assumed +Z forward; verify visually."},
+    {"path":"models/rank-3-core-sci-fi-led-posable-rigged.glb","format":"glb","vertices":7161,"triangles":4591,"skinned":true,"animationClips":[],"boundingBox":{"min":[-0.120352,0.000000,-0.494129],"max":[0.120352,1.000000,0.494130]},"dimensions":[0.240705,1.000000,0.988259],"embeddedImages":["normal (PNG)","color (JPEG)","ORM (JPEG)","LED emissive atlas (PNG)"],"scale":1,"feetAtY":0,"orientation":"Assumed +Z forward; verify visually."},
+    {"path":"models/rank-4-core-sci-fi-led-posable-rigged.glb","format":"glb","vertices":8063,"triangles":4849,"skinned":true,"animationClips":[],"boundingBox":{"min":[-0.130137,0.000000,-0.470646],"max":[0.130137,1.000000,0.470646]},"dimensions":[0.260274,1.000000,0.941291],"embeddedImages":["normal (PNG)","color (JPEG)","ORM (JPEG)","LED emissive atlas (PNG)"],"scale":1,"feetAtY":0,"orientation":"Assumed +Z forward; verify visually."},
+    {"path":"models/rank-5-core-sci-fi-led-posable-rigged.glb","format":"glb","vertices":7763,"triangles":4814,"skinned":true,"animationClips":[],"boundingBox":{"min":[-0.136008,0.000000,-0.472603],"max":[0.136008,1.000000,0.472603]},"dimensions":[0.272016,1.000000,0.945206],"embeddedImages":["normal (PNG)","color (JPEG)","ORM (JPEG)","LED emissive atlas (PNG)"],"scale":1,"feetAtY":0,"orientation":"Assumed +Z forward; verify visually."}
+  ],
+  "repoAssetScan": {"separateTextures":0,"animationFiles":0,"other3dModels":0}
+}
